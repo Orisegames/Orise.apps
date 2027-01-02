@@ -1,1 +1,1 @@
-{"code": 32, "name": "3.32 beta", "file": "boundhop-32.pck", "size": 6885236, "sha256": "227a745f8fd9b28c2afd204036ea9607b58af5b0ac2a410c4995ef93bb82ca6e", "min_apk": 9, "notes": "3.32: iconos nuevos en el menu"}
+{"code": 33, "name": "3.33 beta", "file": "boundhop-33.pck", "size": 6888244, "sha256": "07c5291ea52f0c726c3a27eeee6722461b291ed19e023facb6d1dc91adff9df5", "min_apk": 9, "force": true, "notes": "3.33: online mas fluido"}
